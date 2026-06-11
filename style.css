@@ -1,0 +1,120 @@
+/* ==========================================================================
+   Configurações Gerais e Resets
+   ========================================================================== */
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ==========================================================================
+   Cabeçalho (Header)
+   ========================================================================== */
+header {
+    background-color: #0026ff; /* Verde Nutrição */
+    color: #ffffff;
+    padding: 20px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.titulo {
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* ==========================================================================
+   Conteúdo Principal (Main)
+   ========================================================================== */
+main {
+    padding: 40px 0;
+}
+
+.titulo-secundario {
+    font-size: 1.5rem;
+    color: #0026ff;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #0026ff;
+    padding-bottom: 8px;
+}
+
+/* ==========================================================================
+   Estilização da Tabela (Table)
+   ========================================================================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden; /* Garante que as bordas arredondadas funcionem */
+    box-shadow: 0 4px 15px #0026ff;
+}
+
+th, td {
+    padding: 15px 20px;
+    text-align: left;
+}
+
+/* Cabeçalho da Tabela */
+thead tr {
+    background-color: #0026ff;
+    color: #ffffff;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+/* Linhas do Corpo da Tabela */
+tbody tr {
+    border-bottom: 1px solid #e0e0e0;
+    transition: background-color 0.2s ease;
+}
+
+/* Efeito Zebrado (Cores alternadas nas linhas) */
+tbody tr:nth-of-type(even) {
+    background-color: #f9fbf9;
+}
+
+/* Efeito de Hover (Destaque ao passar o mouse) */
+tbody tr:hover {
+    background-color: #e8f5e9;
+}
+
+/* Alinhamento específico para colunas numéricas (Opcional, mas melhora a leitura) */
+.info-peso, .info-altura, .info-gordura, .info-imc {
+    text-align: right;
+}
+
+th:not(:first-child) {
+    text-align: right;
+}
+
+/* ==========================================================================
+   Responsividade (Telas menores / Celulares)
+   ========================================================================== */
+@media (max-width: 600px) {
+    th, td {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+    
+    /* Permite rolagem horizontal na tabela caso a tela seja muito pequena */
+    section.container {
+        overflow-x: auto;
+    }
+}
